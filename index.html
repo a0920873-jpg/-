@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About Me - Fian</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;600&display=swap');
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Kanit', sans-serif;
+        }
+
+        body {
+            background-color: #f4f7f6;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+        }
+
+        header {
+            text-align: center;
+            background: linear-gradient(135deg, #2d5a27 0%, #4a7c44 100%);
+            color: white;
+            padding: 60px 20px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            margin-bottom: 40px;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background-color: #fff;
+            margin-bottom: 20px;
+            border: 5px solid rgba(255,255,255,0.3);
+            display: inline-block;
+        }
+
+        .info-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            transition: transform 0.3s ease;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        h1 { font-size: 2.5rem; margin-bottom: 10px; }
+        h2 { color: #2d5a27; margin-bottom: 15px; border-left: 4px solid #2d5a27; padding-left: 10px; }
+        p { margin-bottom: 10px; font-size: 1.1rem; }
+
+        .tag {
+            display: inline-block;
+            background: #e8f5e9;
+            color: #2d5a27;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <div class="profile-img">
+            <!-- ใส่รูปภาพของคุณที่นี่ -->
+            <img src="https://via.placeholder.com/150" alt="Profile" style="border-radius: 50%; width: 100%;">
+        </div>
+        <h1>มูฮามัดซูฟียัน ตาเยะ</h1>
+        <p>ชื่อเล่น: เฟียน | รหัสนักศึกษา: 6757200112</p>
+    </header>
+
+    <div class="info-grid">
+        <div class="card">
+            <h2>Lifestyle</h2>
+            <p><strong>เครื่องดื่มที่ชอบ:</strong> มัจฉะ (Matcha)</p>
+            <p><strong>เมนูโปรด:</strong> สลัดทูน่า</p>
+        </div>
+
+        <div class="card">
+            <h2>Interests</h2>
+            <p><strong>กีฬาที่ชื่นชอบ:</strong> พิลาทิส (Pilates)</p>
+            <p><strong>ศิลปินที่ชอบ:</strong> บ่าววี</p>
+        </div>
+    </div>
+
+    <footer style="text-align: center; margin-top: 50px; color: #888; font-size: 0.9rem;">
+        <p>© 2026 Personal Introduction Page - Fian</p>
+    </footer>
+</div>
+
+</body>
+</html>
